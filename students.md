@@ -23,7 +23,7 @@ layout: default
 - Taihei Yamaguchi (Ongoing)
 - Yu Naoe (Ongoing)
 - Ruru Watanabe (Ongoing)
-- Kohsei Eguchi (Ongoing)
+- Kosei Eguchi (Ongoing)
 - Aoi Shimamura (Bachelor degree, Mar. 2026)
 - Yushi Yamaguchi (Bachelor degree, Mar. 2026)
 - Haruto Oda (Bachelor degree, Mar. 2026)

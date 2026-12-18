@@ -10,7 +10,7 @@ layout: default
 (Last updated: Dec. 2026)
 
 ### Books
-- Donghui Lin, Pradeep Kumar Murukannaiah, Rafik Hadfi, and Shigeo Matsubara, Eds., _Principles and Practice of Multi-Agent Systems: 27th International Conference, PRIMA 2026, Kumamoto, Japan, December 14–17, 2026, Proceedings_. Lecture Notes in Computer Science, Springer, 2027. ISBN 978-3-032-46901-4. [[DOI](https://doi.org/10.1007/978-3-032-46902-1)]
+- Donghui Lin, Pradeep Kumar Murukannaiah, Rafik Hadfi, and Shigeo Matsubara, Eds., _Principles and Practice of Multi-Agent Systems: 27th International Conference, PRIMA 2026, Kumamoto, Japan, December 14–17, 2026, Proceedings_. Lecture Notes in Artificial Intelligence, 17237, Springer, 2027. ISBN 978-3-032-46901-4. [[DOI](https://doi.org/10.1007/978-3-032-46902-1)]
 - Donghui Lin, Toru Ishida, Franco Zambonelli, and Itsuki Noda, Eds., _Massively Multi-Agent Systems II_. Lecture Notes in Artificial Intelligence, 11422, Springer, 2019. ISBN 978-3-030-20936-0. [[DOI](https://doi.org/10.1007/978-3-030-20937-7)]
 - Yohei Murakami, Donghui Lin, Toru Ishida, Eds., _Services Computing for Language Resources_. Springer, 2018. ISBN 978-981-10-7793-7. [[DOI](https://doi.org/10.1007/978-981-10-7793-7)]
 - Yohei Murakami and Donghui Lin, Eds., _Worldwide Language Service Infrastructure_. Lecture Notes in Artificial Intelligence, 9442, Springer, 2016. ISBN 978-3-319-31467-9. [[DOI](https://doi.org/10.1007/978-3-319-31468-6)]
